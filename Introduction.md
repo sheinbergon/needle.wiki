@@ -10,7 +10,8 @@ Differing from the above mentioned libraries, corrosion focuses on flexibility a
 ## Feature Overview
 
  - Linux/Windows OS support
- - `Corroded` - an affinity aware drop-in replacements for a java `Thread`, providing externally controlled affinity outside of its execution scope.
+ - `Corroded` - an affinity aware drop-in replacements for a java `Thread`
+	 - Externally controlled affinity outside of its execution scope is supported.
 	 - Minimal integration support is also available by calling `Corrosion.get()` and `Corrosion.set()` methods from within the execution scope of the `Thread`. 
  - Java concurrent extensions:
 	 - `FixedAffinityCorrodedFactory` - A `ThreadFactory` implementation generating spawning new threads with a specified affinity.
