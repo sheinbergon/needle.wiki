@@ -3,9 +3,9 @@ Corrosion provides a feature rich, unopinionated interface to core affinity (aka
 Built on top of [JNA](https://github.com/java-native-access/jna), this library utilizes the underlying OS scheduling facilities in order to assign selected threads to utilize specific CPU cores.
 
 ## Motivation
-Similar to other affinity frameworks such as OpenHFT's [Java-Thread-Affinity](https://github.com/OpenHFT/Java-Thread-Affinity) or CorrelBlocks' [CoralThreads](http://www.coralblocks.com/index.php/coralthreads-straight-to-the-point/), this library was written in order to address the needs of HFT platforms.
+Similar to other affinity frameworks such as [Java-Thread-Affinity](https://github.com/OpenHFT/Java-Thread-Affinity) by OpenHFT or [CoralThreads](http://www.coralblocks.com/index.php/coralthreads-straight-to-the-point/) by CorrelBlocks, this library was written in order to address the needs of HFT platforms.
 
-Differing from the above mentioned libraries, corrosion focus on flexibility and extensibility, and aims to help the developer better divide compute resources between critical and non-critical application paths, with ease of use and integration in mind.
+Differing from the above mentioned libraries, corrosion focuses on flexibility and extensibility, and aims to help the developer better divide compute resources between critical and non-critical application paths, with ease of use and integration in mind.
 
 ## Feature Overview
 
