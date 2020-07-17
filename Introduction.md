@@ -10,11 +10,11 @@ Differing from the above mentioned libraries, needle focuses on flexibility and 
 ## Feature Overview
 
  - Linux/Windows OS support
- - `PinnedThread` - an affinity aware drop-in replacements for a java `Thread`, allowing to externally control the thread's affinity.
+ - `PinnedThread` - an affinity aware drop-in replacements for a java `Thread`, providing external control over the thread's affinity.
  - `Needle` - provides minimal integration by calling `affinity` methods from within the execution scope of a standard `Thread`. 
  - Java concurrent extensions:
-	 - `FixedAffinityPinnedThreadFactory` - A `ThreadFactory` implementation generating spawning new threads with a specified affinity.
-	 - `GovernedAffinityPinnedThreadFactory` - Provides the ability of altering the affinity of all threads (live and future) governed by this factory beyond their creation.
+	 - `FixedAffinityPinnedThreadFactory` - A `ThreadFactory` implementation spawning new threads using a predetermined affinity.
+	 - `GovernedAffinityPinnedThreadFactory` - Provides the ability of altering the affinity of all threads (live and unborn) governed by this factory beyond their creation.
 	 - `PinnedThreadPoolExecutor` and `ScheduledPinnedThreadPoolExecutor` - Shorthand factories to affinity aware executors.
 
 ## Roadmap
@@ -23,6 +23,6 @@ Differing from the above mentioned libraries, needle focuses on flexibility and 
  - RxJava integration extension
  - Affinity lock support
  - MacOS support
- - Web-based affinity reporting/control
+ - Web-based/API affinity reporting/control
  - Akka integration extension
  - Vert.X integration extension
