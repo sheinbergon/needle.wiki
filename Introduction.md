@@ -3,19 +3,23 @@ Needle provides a feature rich, unopinionated interface to core affinity (aka "C
 Built on top of [JNA](https://github.com/java-native-access/jna), this library utilizes the underlying OS scheduling facilities in order to assign selected threads to utilize specific CPU cores.
 
 ## Motivation
-Similar to other affinity frameworks such as [Java-Thread-Affinity](https://github.com/OpenHFT/Java-Thread-Affinity) by OpenHFT or [CoralThreads](http://www.coralblocks.com/index.php/coralthreads-straight-to-the-point/) by CorrelBlocks, this library was written in order to address the needs of HFT platforms.
 
-Differing from the above mentioned libraries, needle focuses on flexibility and extensibility, and aims to help the developer better divide compute resources between critical and non-critical application paths, with ease of use and integration in mind.
+This library was written in order to address the needs of HFT platforms, similar to other affinity frameworks such as:
+
+ - [Java-Thread-Affinity](https://github.com/OpenHFT/Java-Thread-Affinity) by OpenHFT 
+ - [CoralThreads](http://www.coralblocks.com/index.php/coralthreads-straight-to-the-point/) by CorrelBlocks
+
+
+Differing from the aforementioned libraries, _needle_ focuses on flexibility and extensibility, aiming to help the developer better divide compute resources between critical and non-critical application paths, with ease of use and integration in mind.
 
 ## Feature Overview
 
  - Linux/Windows OS support
- - `PinnedThread` - an affinity aware drop-in replacements for a java `Thread`, providing external control over the thread's affinity.
- - `Needle` - provides minimal integration by calling `affinity` methods from within the execution scope of a standard `Thread`. 
- - Java concurrent extensions:
-	 - `FixedAffinityPinnedThreadFactory` - A `ThreadFactory` implementation spawning new threads using a predetermined affinity.
-	 - `GovernedAffinityPinnedThreadFactory` - Provides the ability of altering the affinity of all threads (live and unborn) governed by this factory beyond their creation.
-	 - `PinnedThreadPoolExecutor` and `ScheduledPinnedThreadPoolExecutor` - Shorthand factories to affinity aware executors.
+ - Affinity aware drop-in replacements for a java thread, providing external control over a thread's affinity.
+ - Minimal integration affinity control by calling `affinity` methods from within the execution scope of a standard thread. 
+ - Java concurrent extensions, either in the form thread-factory implementation or affinity aware executors
+ - Basic Kotlin support
+
 
 ## Roadmap
 
