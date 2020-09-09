@@ -12,6 +12,31 @@ This library was written in order to address the needs of HFT platforms, similar
 
 Differing from the aforementioned libraries, _needle_ focuses on flexibility and extensibility, aiming to help the developer better divide compute resources between critical and non-critical application paths, with ease of use and integration in mind.
 
+## Getting Started
+
+Just add the following maven (artifacts are hosted on maven central), and you're all set to start pinning!
+
+```xml
+<dependency>
+    <groupId>org.sheinbergon</groupId>
+    <!-- also retrieves the needle-core dependency  -->
+    <artifactId>needle-concurrent</artifactId>
+    <version>0.1.1-RELEASE</version>
+    <type>jar</type>
+</dependency>
+```
+
+Or if you're working with gradle:
+
+```groovy
+ compile 'org.sheinbergon:needle-concurrent:0.1.1-RELEASE'
+```
+
+
+
+
+
+
 ## Feature Overview
 
  - Linux/Windows OS support
