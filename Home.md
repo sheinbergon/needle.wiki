@@ -29,7 +29,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
 Or if you're working with gradle:
 
 ```groovy
- compile 'org.sheinbergon:needle-concurrent:0.1.1-RELEASE'
+ api 'org.sheinbergon:needle-concurrent:0.1.1-RELEASE'
 ```
 
 
