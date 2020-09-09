@@ -47,11 +47,11 @@ Or if you're working with gradle:
 
 
 ## Roadmap
-
- - Kotlin integration extension
+ - Java Fork-Join Pool Support 
+ - Kotlin CoroutineContext Support
+ - Web-based/API affinity reporting/control
  - RxJava integration extension
  - Affinity lock support
- - MacOS support
- - Web-based/API affinity reporting/control
  - Akka integration extension
  - Vert.X integration extension
+ - MacOS support
