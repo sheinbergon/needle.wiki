@@ -21,7 +21,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
     <groupId>org.sheinbergon</groupId>
     <!-- also retrieves the needle-core dependency  -->
     <artifactId>needle-concurrent</artifactId>
-    <version>0.1.2-RELEASE</version>
+    <version>0.1.3-RELEASE</version>
     <type>jar</type>
 </dependency>
 ```
@@ -29,7 +29,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
 Or if you're working with gradle:
 
 ```groovy
- api 'org.sheinbergon:needle-concurrent:0.1.2-RELEASE'
+ api 'org.sheinbergon:needle-concurrent:0.1.3-RELEASE'
 ```
 
 
@@ -47,10 +47,11 @@ Or if you're working with gradle:
 
 
 ## Roadmap
- - Java Fork-Join Pool drop-in replacement 
+ - ~~Java Fork-Join Pool drop-in replacement~~ 
+ - Detailed Wiki
  - Kotlin coroutine contenxt extension
- - Web-based/API affinity reporting/control
  - Affinity lock support
+ - Web-based/API affinity reporting/control
  - RxJava integration extension
  - Akka integration extension
  - Vert.X integration extension
