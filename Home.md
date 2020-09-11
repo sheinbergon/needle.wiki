@@ -52,7 +52,9 @@ Or if you're working with gradle:
  - Kotlin coroutine contenxt extension
  - Affinity lock support
  - Web-based/API affinity reporting/control
- - RxJava integration extension
  - Akka integration extension
  - Vert.X integration extension
+
+## Probably not on the roadmap
  - MacOS support
+ - RxJava integration extension
