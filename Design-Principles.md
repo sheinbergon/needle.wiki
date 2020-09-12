@@ -11,7 +11,7 @@ While financial trading is one of the most veteran fields to have been revolutio
 
 ## It's Time to Get With the Times
 
-Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example). But, we also need to acknowledge the IT industry, both in terms of hardware and software, has underwent drastic changes in the past decade or so:
+Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example). But, we also need to acknowledge the fact the IT industry, both in terms of hardware and software, has undergone drastic changes in the past decade or so:
  
 * Dozens of new programming languages have sprung up, often exchanging simplicity and ease with optimal performance to a varying degree
 * Engineering man-power puts a heavier emphasis on proficiency in upper-level languages. It's much easier to recruit good JVM ecosystem engineers or Node.JS programmers than C/C++ ones.
