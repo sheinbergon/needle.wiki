@@ -13,5 +13,6 @@ Of course, and especially in the in the field of algorithmic trading, there are 
 * Engineering man-power puts a heavier emphasis on proficiency in upper-level languages. It's much easier to recruit good JVM ecosystem engineers or Node.JS programmers than C/C++ ones.
 * Compute resources, even in constrained execution environments (as opposed to various "clouds") are much more abundant. Having 16, 24 or even 64 real cores in a single socket is a much more common sight these days, as opposed to days were the industry was dominated by single core processors.
 * We don't really deal with single applications anymore. Instead we build software platforms, most often comprised of a multitude of services running on top of different execution environments and operating systems, spanning across multiple data-centers.
-* **Data is king**. It's not enough to have our applications, compute constrained as they, just operate, or write logs at best. We need a clear a visibility of what's going on in real-time.
+* **Data is king**. It's not enough to have our applications, compute constrained as they, just operate, or write logs at best. We need 
+ clear a visibility of what's going on in real-time.
 
