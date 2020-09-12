@@ -9,7 +9,7 @@ While financial trading is one of the most veteran fields to have been revolutio
 * Deal as little as possible with threading/concurrency concerns.
 * Ensure your critical path remains as shortest as possible.
 
-## It's time to get with the times
+## It's Time to Get With the Times
 
 Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example). But, we also need to acknowledge the IT industry, both in terms of hardware and software, has underwent drastic changes in the past decade or so:
  
@@ -21,4 +21,4 @@ Of course, and especially in the in the field of algorithmic trading, there are 
 * **Data is king**. It's not enough to have our applications, compute constrained as they, just operate (or write logs at best). We need 
  clear a visibility of what's going on in real-time.
 
-## But what does it all with CPU affinity?
+## But What Does it All Have to Do With CPU Affinity?
