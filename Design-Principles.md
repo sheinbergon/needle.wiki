@@ -9,8 +9,6 @@ While financial trading is one of the most veteran fields to have been revolutio
 * Deal as little as possible with threading/concurrency concerns.
 * Ensure your critical path remains as shortest as possible.
 
-
-
 ## It's time to get with the times
 
 Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example). But, we also need to acknowledge the IT industry, both in terms of hardware and software, has underwent drastic changes in the past decade or so:
@@ -19,7 +17,8 @@ Of course, and especially in the in the field of algorithmic trading, there are 
 * Engineering man-power puts a heavier emphasis on proficiency in upper-level languages. It's much easier to recruit good JVM ecosystem engineers or Node.JS programmers than C/C++ ones.
 * Compute resources, even in constrained execution environments (as opposed to various "clouds") are much more abundant. Having 16, 24 or even 64 real cores in a single socket is a much more common sight these days, as opposed to days were the industry was dominated by single core processors.
 * We don't really deal with single applications anymore. Instead we build software platforms, most often comprised of a multitude of services running on top of different execution environments and operating systems, spanning across multiple data-centers.
-* **Data is king**. It's not enough to have our applications, compute constrained as they, just operate, or write logs at best. We need 
+* Following proper software design paradigms (as well as inventing new ones from time to time) has become a true concern in the current day and age. Some of the newer software design paradigms doesn't really go along with single-threaded, simple software design concepts.
+* **Data is king**. It's not enough to have our applications, compute constrained as they, just operate (or write logs at best). We need 
  clear a visibility of what's going on in real-time.
 
 ## But what does it all with CPU affinity?
