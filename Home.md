@@ -51,6 +51,7 @@ Or if you're working with gradle:
  - Detailed Wiki
  - Kotlin coroutine contenxt extension
  - Affinity lock support
+ - Core thread shielding
  - Web-based/API affinity reporting/control
  - Akka integration extension
  - Vert.X integration extension
