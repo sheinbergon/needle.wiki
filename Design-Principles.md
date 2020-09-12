@@ -1,3 +1,5 @@
+## Origin
+
 Traditional thread-level CPU affinity solutions are utilized in scenarios where, on one hand, compute resource are constrained, while the low-latency, guaranteed execution times are required. HFT (**H**igh-**F**requency-**T**rading) system are often subject to such execution conditions, which is why we usually tend to see software solutions addressing CPU affinity concerns in the context of such system.
 
 While financial trading is one of the most veteran fields to have been revolutionized by the advancements in IT computer technology, the fundamental approach to optimizing critical applications performance in such environments remained mostly the same:
@@ -7,7 +9,11 @@ While financial trading is one of the most veteran fields to have been revolutio
 * Deal as little as possible with threading/concurrency concerns.
 * Ensure your critical path remains as shortest as possible.
 
-Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example), we also need to acknowledge the IT industry, both in terms of hardware and software, has underwent drastic changes in the past decade or so:
+
+
+## It's time to get with the times
+
+Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example). But, we also need to acknowledge the IT industry, both in terms of hardware and software, has underwent drastic changes in the past decade or so:
  
 * Dozens of new programming languages have sprung up, often exchanging simplicity and ease with optimal performance to a varying degree
 * Engineering man-power puts a heavier emphasis on proficiency in upper-level languages. It's much easier to recruit good JVM ecosystem engineers or Node.JS programmers than C/C++ ones.
@@ -16,3 +22,4 @@ Of course, and especially in the in the field of algorithmic trading, there are 
 * **Data is king**. It's not enough to have our applications, compute constrained as they, just operate, or write logs at best. We need 
  clear a visibility of what's going on in real-time.
 
+## But what does it all with CPU affinity?
