@@ -9,7 +9,6 @@ This library was written in order to address the needs of HFT platforms, similar
  - [Java-Thread-Affinity](https://github.com/OpenHFT/Java-Thread-Affinity) by OpenHFT 
  - [CoralThreads](http://www.coralblocks.com/index.php/coralthreads-straight-to-the-point/) by CorrelBlocks
 
-
 Differing from the aforementioned libraries, _needle_ focuses on flexibility and extensibility, aiming to help the developer better divide compute resources between critical and non-critical application paths, with ease of use and integration in mind.
 
 ## Getting Started
@@ -21,7 +20,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
     <groupId>org.sheinbergon</groupId>
     <!-- also retrieves the needle-core dependency  -->
     <artifactId>needle-concurrent</artifactId>
-    <version>0.1.3-RELEASE</version>
+    <version>0.1.4-RELEASE</version>
     <type>jar</type>
 </dependency>
 ```
@@ -29,29 +28,23 @@ Just add the following maven (artifacts are hosted on maven central), and you're
 Or if you're working with gradle:
 
 ```groovy
- api 'org.sheinbergon:needle-concurrent:0.1.3-RELEASE'
+ api 'org.sheinbergon:needle-concurrent:0.1.4-RELEASE'
 ```
-
-
-
-
-
 
 ## Feature Overview
 
  - Linux/Windows OS support
  - Affinity aware drop-in replacements for a java thread, providing external control over a thread's affinity.
  - Minimal integration affinity control by calling `affinity` methods from within the execution scope of a standard thread. 
- - Java concurrent extensions, either in the form thread-factory implementation or affinity aware executors
- - Basic Kotlin support
-
+ - Java concurrent extensions, either in the form thread-factory implementation or affinity aware executors (thread-pool, scheduled and fork-join pools)
+ - Kotlin support (coroutines pinned dispatchers)
 
 ## On the Roadmap
  - ~~Java Fork-Join Pool drop-in replacement~~ 
- - Detailed Wiki
- - Kotlin coroutine contenxt extension
- - Affinity lock support
+ - ~~Kotlin coroutine dispatcher extension~~
  - Core thread shielding
+ - Detailed Wiki
+ - Affinity lock support
  - Web-based/API affinity reporting/control
  - Akka integration extension
  - Vert.X integration extension
