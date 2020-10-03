@@ -9,7 +9,7 @@ While financial trading is one of the most veteran fields to have been revolutio
 * Deal as little as possible with threading/concurrency concerns.
 * Ensure your critical path remains as short as possible.
 
-## It's Time to Get With the Times
+## Getting With the Times
 
 Of course, and especially in the in the field of algorithmic trading, there are far more drastic approaches (programming entire applications on top of FPGA boards is such an example). But, we also need to acknowledge the fact the IT industry, both in terms of hardware and software, has undergone drastic changes in the past decade or so:
  
