@@ -7,17 +7,19 @@ Taking the time to familiarize yourself them will help you make the most out of 
 
 Simply put, an `AffinityDescriptor` contains core affinity specifications. It has two factory methods you can choose from
 
-### Textual specification
+#### Textual specification
 ```java
 var descriptor = AffinityDescriptor.from("0-2,4");
 ```
-### Binary mask
+#### Binary mask
 ```java
 var descriptor = AffinityDescriptor.from(23);
 ```
-### Notes
-* The above two affinity descriptors are effectually identical. `"0-2,4"` implies cores 1,2,3 and 5 (the core count starts at 0) while `15` in binary is 10111, which refers to the same core range exactly.
+#### Notes
+* The above two affinity descriptors are effectually identical: `"0-2,4"` implies cores 1,2,3 and 5 (the core count starts at 0) while `15` in binary is 10111, which refers to the same core range exactly.
 * Using either `AffinityDescriptor.from("")` or `AffinityDescriptor.from(0)` will result in a '_no affinity_' (empty) descriptor. This is useful for scenarios where affinity settings are irrelevant or undesired (for example, when running tests)
+
+## PinnedThread
 
 ## Minimal Integration
 
@@ -35,8 +37,4 @@ Runnable runnable = () -> {
 // Create a thread and start it
 Thread thread = new Thread(runnable);
 thread.start();
-``` 
-
-
-
-## PinnedThread
+```
