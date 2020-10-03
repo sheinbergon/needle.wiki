@@ -31,3 +31,7 @@ When trying to address core-affinity problem for modern applications, a few conc
 * Any application will most likely have one or more non-critical paths - execution paths for non critical processing that don't affect the applications internal state directly, and which we can allow to be processed at a slower rate/later time. A common example for a non-critical path would be tracing/state data persistence to a remote, external location. This would most likely involve some sort of serialization/encoding and might be compute intensive
 
 As various business concerns grow in complexity within an application, we're likely to see several critical and non-critical paths within a single application. So the key principle it's important to adhere to: **Disallow non-critical path processing from interrupting that of a critical one**
+
+## Beyond Your Reach
+
+Another key factory in meticulously designing compute resource allocation 
