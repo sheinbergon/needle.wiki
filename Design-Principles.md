@@ -34,4 +34,10 @@ As various business concerns grow in complexity within an application, we're lik
 
 ## Beyond Your Reach
 
-Another key factory in meticulously designing compute resource allocation 
+Another key factor in meticulously designing compute resource allocation, is acknowledging the fact that various 3rd partly libraries in your applications, and even some of the JVM's internal facilities, may spawn and manages their own threads (as well as thread pools), sometimes exposing no means of affecting their inception, let alone their affinity and resource allocation. 
+
+Put in other words, you can assign CPU cores to threads spawned and managed explicitly by your code, but if you still have 3rd party library spawning threads that run wild, your efforts are in vein.
+
+## One Needle to Rule Them All
+
+Needle, created mid 2020, tries to take a fresh(er) approach at solving thread-level, core affinity resource allocation problems. The rest of this Wiki will cover the library internals in greater details, demonstrating how various features of the library can help address various concerns raised earlier, such as controlling 3rd party library threads or dividing resources on a critical/non-critical path level.
