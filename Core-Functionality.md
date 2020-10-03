@@ -38,7 +38,7 @@ The only requirement is for thread to be started before trying to access affinit
 
 Extending a `PinnedThread` is also viable, if your design works that way, though it requires additional attention to affinity setting initialization.
 
-## Minimal Integration
+## Needle (Minimal Integration)
 
 In scenarios where it's undesirable or impossible to replace `Thread` implementations with `PinnedThread`, you can apply affinity setting from within the `run()` method in the following way:
 
