@@ -38,11 +38,12 @@ Or if you're working with gradle:
  - Minimal integration affinity control by calling `affinity` methods from within the execution scope of a standard thread. 
  - Java concurrent extensions, either in the form thread-factory implementation or affinity aware executors (thread-pool, scheduled and fork-join pools)
  - Kotlin support (coroutines pinned dispatchers)
+ - Process wide, Thread-level _Core shielding_ via _javaagent_ instrumentation
 
 ## On the Roadmap
  - ~~Java Fork-Join Pool drop-in replacement~~ 
  - ~~Kotlin coroutine dispatcher extension~~
- - ~~Affinity setting/shielding for uncontrolled threads, launched by either the JVM itself or 3rd party libraries~~
+ - ~~Affinity setting/shielding for uncontrolled threads, launched by either the JVM or 3rd party libraries~~
  - Detailed Wiki
  - Affinity lock support
  - Web-based/API affinity reporting/control
