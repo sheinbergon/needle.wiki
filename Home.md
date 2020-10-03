@@ -20,7 +20,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
     <groupId>org.sheinbergon</groupId>
     <!-- also retrieves the needle-core dependency  -->
     <artifactId>needle-concurrent</artifactId>
-    <version>0.1.4-RELEASE</version>
+    <version>0.2.0-RELEASE</version>
     <type>jar</type>
 </dependency>
 ```
@@ -28,7 +28,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
 Or if you're working with gradle:
 
 ```groovy
- api 'org.sheinbergon:needle-concurrent:0.1.4-RELEASE'
+ api 'org.sheinbergon:needle-concurrent:0.2.0-RELEASE'
 ```
 
 ## Feature Overview
@@ -42,7 +42,7 @@ Or if you're working with gradle:
 ## On the Roadmap
  - ~~Java Fork-Join Pool drop-in replacement~~ 
  - ~~Kotlin coroutine dispatcher extension~~
- - Core thread shielding
+ - ~~Affinity setting/shielding for uncontrolled threads, launched by either the JVM itself or 3rd party libraries~~
  - Detailed Wiki
  - Affinity lock support
  - Web-based/API affinity reporting/control
