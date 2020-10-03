@@ -37,7 +37,7 @@ Or if you're working with gradle:
  - Affinity aware drop-in replacements for a java thread, providing external control over a thread's affinity.
  - Minimal integration affinity control by calling `affinity` methods from within the execution scope of a standard thread. 
  - Java concurrent extensions, either in the form thread-factory implementation or affinity aware executors (thread-pool, scheduled and fork-join pools)
- - Kotlin support (coroutines pinned dispatchers)
+ - Kotlin support (including coroutines pinned dispatchers)
  - Process wide, Thread-level _Core shielding_ via _javaagent_ instrumentation
 
 ## On the Roadmap
