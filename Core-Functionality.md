@@ -30,6 +30,9 @@ For maximum flexibility, a `PinnedThread` can be started with or without an init
 Unlike traditional affinity solutions, one of the key strengths of the `PinnedThread` is its ability to alter the thread's affinity setting externally, beyond its inception!
 
 
+We can also inquire about a `PinnedThread` current affinity settings.
+
+
 The only requirement is for thread to be started before trying to access affinity related functionality. Failure in doing so will result in an error  
 
 
