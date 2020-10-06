@@ -22,7 +22,7 @@ var descriptor = AffinityDescriptor.from(23);
 ## Pinned Thread
 
 `PinnedThread` extends upon a standard JVM `Thread` by adding affinity awareness. Once the thread is started, affinity settings specified
-via the `AffinityDescriptor` are applied
+via the `AffinityDescriptor` are applied.
 
 ```java
 AffinityDescriptor descriptor = AffinityDescriptor.from("0-1,4-5");
@@ -32,9 +32,9 @@ thread.start();
 thread.join();
 ```
 
-For maximum flexibility, a `PinnedThread` can be started with or without an initial affinity, as various constructors exist:
+For maximum flexibility, a `PinnedThread` can be started with or without an initial affinity, as various constructors exist.
 
-Unlike traditional affinity solutions, one of the key strengths of the `PinnedThread` is its ability to alter the thread's affinity setting externally, beyond its inception!
+Unlike traditional affinity solutions, one of the key strengths of the `PinnedThread` is its ability have its affinity settings altered externally (not from within the thread's execution scope), beyond its inception!
 
 ```java
 Runnable runnable = () -> {
@@ -64,6 +64,20 @@ thread.affinity(descriptor); // a NeedleException is thrown
 ```
 
 Extending a `PinnedThread` is also viable, if your design works that way, though it requires additional attention to affinity setting initialization.
+
+```java
+class ExtensionThread extends PinnedThread {
+   
+   ExtensionThread(AffinityDescriptor descriptor) {
+      super(descriptor);
+   }
+
+   @Override
+   public void run() {
+      super.run(); // Always call super.run() first in order to ensure affinity settings are properly applied
+      ...
+   }
+}
 
 ## Needle (Minimal Integration)
 
