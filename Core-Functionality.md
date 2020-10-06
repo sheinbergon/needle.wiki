@@ -58,8 +58,8 @@ The only requirement is for the thread to be started before trying to access aff
 
 ```java
 Runnable runnable = () -> {...};
-var thread = new PinnedThread(runnable);
-var descriptor = AffinityDescriptor.from("0-1,4-5");
+PinnedThread thread = new PinnedThread(runnable);
+AffinityDescriptor descriptor = AffinityDescriptor.from("0-1,4-5");
 thread.affinity(descriptor); // a NeedleException is thrown
 ```
 
