@@ -46,10 +46,10 @@ Runnable runnable = () -> {
    } catch (InterruptedException ix) {
    }
 };
-var thread = new PinnedThread(runnable);
+Thread thread = new PinnedThread(runnable);
 thread.start();
 Thread.sleep(1000L);
-var descriptor = AffinityDescriptor.from("0-1,4-5");
+AffinityDescriptor descriptor = AffinityDescriptor.from(3L);
 thread.affinity(descriptor);
 thread.join();
 ```
@@ -59,7 +59,7 @@ The only requirement is for the thread to be started before trying to access aff
 ```java
 Runnable runnable = () -> {...};
 PinnedThread thread = new PinnedThread(runnable);
-AffinityDescriptor descriptor = AffinityDescriptor.from("0-1,4-5");
+AffinityDescriptor descriptor = AffinityDescriptor.from("1,3");
 thread.affinity(descriptor); // a NeedleException is thrown
 ```
 
