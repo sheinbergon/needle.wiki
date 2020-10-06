@@ -77,6 +77,8 @@ class ExtensionThread extends PinnedThread {
    @Override
    public void run() {
       super.run(); // Always call super.run() first in order to ensure affinity settings are properly applied
+
+      // Your code goes here
    }
 }
 ```
@@ -88,10 +90,10 @@ In scenarios where it's undesirable or impossible to replace `Thread` implementa
 ```java
 // Put the affinity setting inside the Runnable
 Runnable runnable = () -> {
-    var descriptor = AffinityDescriptor.from("0-1,3");
-    Needle.affinity(descriptor);
+   var descriptor = AffinityDescriptor.from("0-1,3");
+   Needle.affinity(descriptor);
 
-    // Put the rest of your code here
+   // Your code goes here
 };
 
 // Create a thread and start it
