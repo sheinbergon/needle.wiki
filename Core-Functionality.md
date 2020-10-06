@@ -59,7 +59,7 @@ thread.join();
 The only requirement is for the thread to be started before trying to access affinity related functionality. Failure in doing so will result in an error
 
 ```java
-Runnable runnable = () -> {...};
+Runnable runnable = () -> {};
 PinnedThread thread = new PinnedThread(runnable);
 AffinityDescriptor descriptor = AffinityDescriptor.from("1,3");
 thread.affinity(descriptor); // a NeedleException is thrown
@@ -77,7 +77,6 @@ class ExtensionThread extends PinnedThread {
    @Override
    public void run() {
       super.run(); // Always call super.run() first in order to ensure affinity settings are properly applied
-      ...
    }
 }
 ```
