@@ -78,6 +78,7 @@ class ExtensionThread extends PinnedThread {
       ...
    }
 }
+```
 
 ## Needle (Minimal Integration)
 
