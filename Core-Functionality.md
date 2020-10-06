@@ -69,7 +69,7 @@ AffinityDescriptor descriptor = AffinityDescriptor.from("1,3");
 thread.affinity(descriptor); // a NeedleException is thrown
 ```
 
-Extending the `PinnedThread` class is also viable, if your design works that way, though it requires additional attention to affinity setting initialization.
+Subclassing the `PinnedThread` class is also a viable option, if your design works that way. Note that this approach requires additional attention to affinity setting initialization.
 
 ```java
 class ExtensionThread extends PinnedThread {
