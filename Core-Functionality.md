@@ -32,6 +32,22 @@ thread.start();
 
 For maximum flexibility, a `PinnedThread` can be started with or without an initial affinity, as various constructors exist:
 
+```java
+Runnable runnable = () -> {
+   try {
+      while (!Thread.interrupted()) {
+         System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());
+         Thread.sleep(500L);
+      }
+   } catch (InterruptedException ix) {
+   }
+};
+PinnedThread thread = new PinnedThread(runnable);
+thread.start();
+Thread.sleep(1000L);
+AffinityDescriptor descriptor = AffinityDescriptor.from("0-1,4-5");
+thread.affinity(descriptor);
+```
 
 Unlike traditional affinity solutions, one of the key strengths of the `PinnedThread` is its ability to alter the thread's affinity setting externally, beyond its inception!
 
