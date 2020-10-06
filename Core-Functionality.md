@@ -21,6 +21,8 @@ var descriptor = AffinityDescriptor.from(23);
 
 ## Pinned Thread
 
+#### Basic Usage
+
 At the core of this library lies the `PinnedThread` - a JVM `Thread` subclass that adds affinity awareness.  
 Once the thread is started, affinity settings passed via the `AffinityDescriptor` are applied.
 
@@ -31,6 +33,8 @@ PinnedThread thread = new PinnedThread(runnable, descriptor);
 thread.start();
 thread.join();
 ```
+
+#### Mutable Affinity
 
 For maximum flexibility, a `PinnedThread` can be started with or without an initial affinity, as various constructors exist.  
 Unlike traditional affinity solutions, one of the key strengths of the `PinnedThread` is its ability have its affinity settings altered externally (not from within the thread's execution scope), beyond its inception!
@@ -54,6 +58,7 @@ thread.affinity(descriptor);
 thread.interrupt();
 thread.join();
 ```
+#### Caveats
 
 The only requirement is for the thread to be started before trying to access affinity related functionality. Failure in doing so will result in an error
 
