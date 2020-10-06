@@ -39,18 +39,20 @@ Unlike traditional affinity solutions, one of the key strengths of the `PinnedTh
 ```java
 Runnable runnable = () -> {
    try {
-      while (!Thread.interrupted()) {
          System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());
-         Thread.sleep(500L);
-      }
+         Thread current = Thread.currentThread();
+         synchronized (current) { current.wait(); }
    } catch (InterruptedException ix) {
+   } finally {
+     System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());    
    }
 };
-Thread thread = new PinnedThread(runnable);
+PinnedThread thread = new PinnedThread(runnable);
 thread.start();
 Thread.sleep(1000L);
 AffinityDescriptor descriptor = AffinityDescriptor.from(3L);
 thread.affinity(descriptor);
+thread.interrupt();
 thread.join();
 ```
 
