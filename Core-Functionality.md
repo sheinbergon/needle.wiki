@@ -16,7 +16,7 @@ var descriptor = AffinityDescriptor.from("0-2,4");
 var descriptor = AffinityDescriptor.from(23);
 ```
 #### Notes
-* The above two affinity descriptors are effectually identical: `"0-2,4"` implies cores 1,2,3 and 5 (the core count starts at 0) while `15`, which is 10111 in binary, refers to the same core range exactly.
+* The above two affinity descriptors are effectually identical: `"0-2,4"` implies cores 1,2,3 and 5 (the core count starts at 0) while `15`, which is 10111 in binary, refers to an identical core specification (core #1 is the right-most bit).
 * Using either `AffinityDescriptor.from("")` or `AffinityDescriptor.from(0)` will result in a '_no affinity_' (empty) descriptor. This is useful for scenarios where affinity settings are irrelevant or undesired (for example, when running tests)
 
 ## Pinned Thread
