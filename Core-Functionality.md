@@ -1,6 +1,6 @@
 This section of the wiki covers core concepts and functionality. 
 
-These are the foundations on which the entire **_needle_** suite of libraries and modules are built upon. 
+These are the foundations on which the entire **_needle_** suite of libraries and modules are built upon.   
 Taking the time to familiarize yourself them will help you make the most out of this library while avoiding common operational mistakes. 
 
 ## Affinity Descriptor
