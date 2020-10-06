@@ -87,7 +87,7 @@ class ExtensionThread extends PinnedThread {
 }
 ```
 
-## Needle (Minimal Integration)
+## Minimal Integration
 
 In scenarios where it's undesirable or impossible to replace `Thread` implementations with `PinnedThread`, you can apply affinity setting from within the `run()` method in the following way:
 
