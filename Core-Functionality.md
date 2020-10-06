@@ -23,6 +23,12 @@ var descriptor = AffinityDescriptor.from(23);
 
 `PinnedThread` extends upon a standard JVM `Thread` by adding affinity awareness. 
 
+```java
+AffinityDescriptor descriptor = AffinityDescriptor.from("0-1,4-5");
+Runnable runnable = () -> System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());
+PinnedThread thread = new PinnedThread(runnable, descriptor);
+thread.start();
+```
 
 For maximum flexibility, a `PinnedThread` can be started with or without an initial affinity, as various constructors exist:
 
