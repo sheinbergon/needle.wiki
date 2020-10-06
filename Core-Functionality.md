@@ -21,7 +21,7 @@ var descriptor = AffinityDescriptor.from(23);
 
 ## Pinned Thread
 
-`PinnedThread` extends upon a standard JVM `Thread` by adding affinity awareness. Once the thread is started, affinity settings passed
+`PinnedThread` extends upon the standard JVM `Thread` by adding affinity awareness. Once the thread is started, affinity settings passed
 via the `AffinityDescriptor` are applied.
 
 ```java
