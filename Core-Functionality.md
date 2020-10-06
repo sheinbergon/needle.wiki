@@ -21,7 +21,7 @@ var descriptor = AffinityDescriptor.from(23);
 
 ## Pinned Thread
 
-`PinnedThread` extends upon the standard JVM `Thread` by adding affinity awareness.  
+At the core of this library lies the `PinnedThread` - a standard JVM `Thread` subclass that adds affinity awareness.  
 Once the thread is started, affinity settings passed via the `AffinityDescriptor` are applied.
 
 ```java
