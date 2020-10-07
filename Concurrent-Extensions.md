@@ -4,6 +4,8 @@ While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threa
 
 #### PinnedThreadFactory
 
+A supplement for a both `ThreadFactory` and `ForkJoinPool.ForkJoinWorkerThreadFactory`, this interface set the lower-bound for `newThread` methods to `PinnedThread`, forcing affinity-aware implementations. 
+
 #### FixedAffinityPinnedThreadFactory
 
 #### GovernedAffinityPinnedThreadFactory
