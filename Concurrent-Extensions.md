@@ -2,6 +2,16 @@ While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threa
 
 ## Pinned Thread Factories
 
+#### PinnedThreadFactory
 
+#### FixedAffinityPinnedThreadFactory
+
+#### GovernedAffinityPinnedThreadFactory
 
 ## Pinned Thread Executors
+
+#### ScheduledPinnedThreadPoolExecutor
+
+#### PinnedThreadPoolExecutor
+
+#### PinnedForkJoinPool
