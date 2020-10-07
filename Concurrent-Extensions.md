@@ -2,11 +2,10 @@ While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threa
 
 ## Pinned Thread Factories
 
-#### PinnedThreadFactory
+The `PinnedThreadFactory` interface set the lower-bound for `newThread` methods to `PinnedThread`, implying affinity-aware implementations
+for a both `ThreadFactory` and `ForkJoinPool.ForkJoinWorkerThreadFactory`.
 
-A supplement for a both `ThreadFactory` and `ForkJoinPool.ForkJoinWorkerThreadFactory`, this interface set the lower-bound for `newThread` methods to `PinnedThread`, forcing affinity-aware implementations. 
-
-#### FixedAffinityPinnedThreadFactory
+#### Fixed-Affinity Factory
 
 A simple `PinnedThreadFactory` implementation, `FixedAffinityPinnedThreadFactory` ensures all threads created under his rule share the same affinity setting.  
 Once created, neither the factory nor its managed threads affinity cannot be altered externally.
