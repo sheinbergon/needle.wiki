@@ -7,6 +7,6 @@
   * [Minimal Integration](https://github.com/sheinbergon/needle/wiki/Core-Functionality#needle-minimal-integration)
 * [Concurrent Extensions](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions)
   * [Pinned Thread Factories](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-thread-factories)
-  * [Pinned Thread Executores](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-thread-executors)
+  * [Pinned Thread Executors](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-thread-executors)
 * [Kotlin Extension](https://github.com/sheinbergon/needle/wiki/Kotlin-Support)
 * [CPU Shielding](https://github.com/sheinbergon/needle/wiki/CPU-Shielding)
