@@ -8,6 +8,19 @@ A supplement for a both `ThreadFactory` and `ForkJoinPool.ForkJoinWorkerThreadFa
 
 #### FixedAffinityPinnedThreadFactory
 
+A simple `PinnedThreadFactory` implementation, `FixedAffinityPinnedThreadFactory` ensures all threads created under his rule share the same affinity setting.  
+Once created, neither the factory nor its managed threads affinity cannot be altered externally.
+
+
+```java
+AffinityDescriptory descriptor = AffinityDescriptor.from(1L);
+PinnedThreadFactory factory = new FixedAffinityPinnedThreadFactory(descriptor);
+ExecutorService executor = Executores.newFixedThreadPool(2,factory);
+executor.submit(() -> {});
+```
+
+
+
 #### GovernedAffinityPinnedThreadFactory
 
 ## Pinned Thread Executors
