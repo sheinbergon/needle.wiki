@@ -5,22 +5,30 @@ While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threa
 The `PinnedThreadFactory` interface set the lower-bound for `newThread` methods to `PinnedThread`, implying affinity-aware implementations
 for a both `ThreadFactory` and `ForkJoinPool.ForkJoinWorkerThreadFactory`.
 
-#### Fixed-Affinity Factory
+#### Fixed Affinity Thread Factory
 
 A simple `PinnedThreadFactory` implementation, `FixedAffinityPinnedThreadFactory` ensures all threads created under his rule share the same affinity setting.  
-Once created, neither the factory nor its managed threads affinity cannot be altered externally.
-
 
 ```java
-AffinityDescriptory descriptor = AffinityDescriptor.from(1L);
+AffinityDescriptor descriptor = AffinityDescriptor.from(1L);
 PinnedThreadFactory factory = new FixedAffinityPinnedThreadFactory(descriptor);
 ExecutorService executor = Executores.newFixedThreadPool(2,factory);
 executor.submit(() -> {});
 ```
+Once created, neither the factory nor its managed threads affinity cannot be altered externally.
 
+#### Governed Affinity Thread Factory
 
+In scenarios where it's required to modify the affinity of threads managed by a factory (both current and future ones), `GoverenedAffinityPinnedThreadFactory` provides the means of doing so by adding the `alter` method:  
 
-#### GovernedAffinityPinnedThreadFactory
+```java
+PinnedThreadFactory factory = new GovernedAffinityPinnedThreadFactory();
+ExecutorService executor = Executores.newFixedThreadPool(3,factory);
+executor.submit(() -> {});
+AffinityDescriptory descriptor = AffinityDescriptor.from(2L);
+factory.alter(descriptor,true);
+executor.submit(() -> {});
+```
 
 ## Pinned Thread Executors
 
