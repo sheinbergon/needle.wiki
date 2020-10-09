@@ -1,4 +1,4 @@
-While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threading use-cases usually deal thread pools in order to allocate computation resources. The `needle-concurrent` module provides various affinity aware implementations for both `ThreadFactory` and `ExecutorService` in order to further make affinity control integration seamless.
+While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threading use-cases usually deal with thread pools for computation resources allocation. The `needle-concurrent` module provides various affinity aware implementations for both `ThreadFactory` and `ExecutorService` in order to further make affinity control integration seamless.
 
 ## Pinned Thread Factories
 
@@ -19,7 +19,7 @@ Once created, neither the factory nor its managed threads affinity cannot be alt
 
 #### Governed Affinity Thread Factory
 
-In scenarios where it's required to modify the affinity of threads managed by a factory (both current and future ones), `GoverenedAffinityPinnedThreadFactory` provides the means of doing so by adding the `alter` method:  
+In scenarios where it's required to modify the affinity of threads managed by a factory (both live and future ones), `GoverenedAffinityPinnedThreadFactory` provides the means of doing so by adding the `alter` method:  
 
 ```java
 PinnedThreadFactory factory = new GovernedAffinityPinnedThreadFactory();
