@@ -13,7 +13,7 @@ A simple `PinnedThreadFactory` implementation, `FixedAffinityPinnedThreadFactory
 AffinityDescriptor descriptor = AffinityDescriptor.from(1L);
 PinnedThreadFactory factory = new FixedAffinityPinnedThreadFactory(descriptor);
 ExecutorService executor = Executores.newFixedThreadPool(2,factory);
-executor.submit(() -> {});
+executor.submit(() -> { System.out.printf("Factory thread affinity - '%s'%n",  Pinned.current().affinity()); });
 ```
 Once created, neither the factory nor its managed threads affinity cannot be altered externally.
 
@@ -24,10 +24,10 @@ In scenarios where it's required to modify the affinity of threads managed by a 
 ```java
 PinnedThreadFactory factory = new GovernedAffinityPinnedThreadFactory();
 ExecutorService executor = Executores.newFixedThreadPool(3,factory);
-executor.submit(() -> {});
+executor.submit(() -> { System.out.printf("Factory thread affinity - '%s'%n",  Pinned.current().affinity()); });
 AffinityDescriptory descriptor = AffinityDescriptor.from(2L);
 factory.alter(descriptor,true);
-executor.submit(() -> {});
+executor.submit(() -> { System.out.printf("Factory thread affinity - '%s'%n",  Pinned.current().affinity()); });
 ```
 
 ## Pinned Thread Executors
