@@ -28,7 +28,7 @@ Once the thread is started, affinity settings passed via the `AffinityDescriptor
 
 ```java
 AffinityDescriptor descriptor = AffinityDescriptor.from("0-1,4-5");
-Runnable runnable = () -> System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());
+Runnable runnable = () -> System.out.printf("My affinity - '%s'%n", Pinned.current().affinity());
 PinnedThread thread = new PinnedThread(runnable, descriptor);
 thread.start();
 thread.join();
@@ -42,12 +42,12 @@ Unlike traditional affinity solutions, one of the key strengths of the `PinnedTh
 ```java
 Runnable runnable = () -> {
    try {
-         System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());
+         System.out.printf("My affinity - '%s'%n",  Pinned.current().affinity());
          Thread current = Thread.currentThread();
          synchronized (current) { current.wait(); }
    } catch (InterruptedException ix) {
    } finally {
-     System.out.printf("My affinity - '%s'%n", ((Pinned) Thread.currentThread()).affinity());    
+     System.out.printf("My affinity - '%s'%n",  Pinned.current().affinity());    
    }
 };
 PinnedThread thread = new PinnedThread(runnable);
