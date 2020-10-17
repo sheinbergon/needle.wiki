@@ -1,6 +1,6 @@
 
 
-## Inter-Process CPU Shielding
+## OS Level CPU Shielding
 
 
-## Intra-Process CPU Shielding
+## Process Level CPU Shielding
