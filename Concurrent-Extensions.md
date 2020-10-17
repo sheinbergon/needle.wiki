@@ -50,3 +50,5 @@ PinnedExecutors.newScheduledPinnedThreadPool(2,factory);
 // affinity aware fork-join pooled executor
 PinnedExecutors.newPinnedWorkStealingPool(2,factory);
 ```
+
+These `ExecutorService` factories, unlike those provided by the Jvm `Executors`, enforce passing a `PinnedThreadFactory` implementation during inception.
