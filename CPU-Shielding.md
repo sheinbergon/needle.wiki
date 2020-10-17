@@ -3,7 +3,7 @@ No matter what's the scope of resource allocation you're trying to optimize, asi
 In order to address this issue, the concept of CPU Shielding was conceived - excluding a set of specified cores from OS scheduling, meaning no task would be scheduled on the shielded core set, aside from such tasks explicitly designated and set to run inside the shielded core-set.
 This is in turn, helps ensure tasks running inside the shielded core-set won't ever be interrupted by any task not explicitly permitted to do so.        
 
-## OS Process Level
+## OS Process Level Shielding
 
 
 ## JVM Thread Level
