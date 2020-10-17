@@ -1,4 +1,4 @@
-While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threading use-cases usually deal with thread pools for computation resources allocation. The `needle-concurrent` module provides various affinity aware implementations for both `ThreadFactory` and `ExecutorService` in order to further make affinity control integration seamless.
+While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threading use-cases usually deal with thread pools for computation resources allocation. The `needle-concurrent` module provides various affinity aware facilities & factories, serving as drop-in replacements for their standard JVM concurrent counterparts, in order to further make affinity control integration seamless.
 
 ## Pinned Thread Factory
 
