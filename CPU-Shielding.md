@@ -8,4 +8,4 @@ In order to address this issue, the concept of CPU Shielding was conceived - exc
 ## Process Level Shielding
 
 
-## JVM Thread Level
+## JVM Thread Level Shielding
