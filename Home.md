@@ -20,7 +20,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
     <groupId>org.sheinbergon</groupId>
     <!-- also retrieves the needle-core dependency  -->
     <artifactId>needle-concurrent</artifactId>
-    <version>0.2.1-RELEASE</version>
+    <version>0.3.0-RELEASE</version>
     <type>jar</type>
 </dependency>
 ```
@@ -28,7 +28,7 @@ Just add the following maven (artifacts are hosted on maven central), and you're
 Or if you're working with gradle:
 
 ```groovy
- api 'org.sheinbergon:needle-concurrent:0.2.1-RELEASE'
+ api 'org.sheinbergon:needle-concurrent:0.3.0-RELEASE'
 ```
 
 ## Feature Overview
