@@ -9,4 +9,4 @@
   * [Pinned Thread Factory](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-thread-factory)
   * [Pinned Executors](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-executors)
 * [Kotlin Extension](https://github.com/sheinbergon/needle/wiki/Kotlin-Support)
-* [Needle Affinity Agent (Core Shielding)](https://github.com/sheinbergon/needle/wiki/Needle-Affinity-Agent-(Core-Shielding))
+* [Affinity Agent (Core Shielding)](https://github.com/sheinbergon/needle/wiki/Affinity-Agent-(Core-Shielding))
