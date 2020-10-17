@@ -8,5 +8,5 @@
 * [Concurrent Extensions](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions)
   * [Pinned Thread Factory](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-thread-factory)
   * [Pinned Executors](https://github.com/sheinbergon/needle/wiki/Concurrent-Extensions#pinned-executors)
-* [Kotlin Extension](https://github.com/sheinbergon/needle/wiki/Kotlin-Support)
+* [Kotlin Extensions](https://github.com/sheinbergon/needle/wiki/Kotlin-Support)
 * [Core Shielding](https://github.com/sheinbergon/needle/wiki/Core-Shielding)
