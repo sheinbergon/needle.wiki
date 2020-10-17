@@ -1,6 +1,6 @@
 
 
-## OS Process Level CPU Shielding
+## OS Process Level
 
 
-## JVM Thread Level CPU Shielding
+## JVM Thread Level
