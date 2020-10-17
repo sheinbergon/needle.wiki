@@ -12,7 +12,7 @@ A simple `PinnedThreadFactory` implementation, `FixedAffinityPinnedThreadFactory
 ```java
 AffinityDescriptor descriptor = AffinityDescriptor.from(1L);
 PinnedThreadFactory factory = new FixedAffinityPinnedThreadFactory(descriptor);
-ExecutorService executor = Executores.newFixedThreadPool(2,factory);
+ExecutorService executor = Executors.newFixedThreadPool(2,factory);
 executor.submit(() -> { System.out.printf("Factory thread affinity - '%s'%n",  Pinned.current().affinity()); });
 ```
 Once created, neither the factory nor its managed threads affinity cannot be altered externally.
@@ -23,17 +23,30 @@ In scenarios where it's required to modify the affinity of threads managed by a 
 
 ```java
 PinnedThreadFactory factory = new GovernedAffinityPinnedThreadFactory();
-ExecutorService executor = Executores.newFixedThreadPool(3,factory);
+ExecutorService executor = Executors.newFixedThreadPool(3,factory);
 executor.submit(() -> { System.out.printf("Factory thread affinity - '%s'%n",  Pinned.current().affinity()); });
 AffinityDescriptory descriptor = AffinityDescriptor.from(2L);
 factory.alter(descriptor,true);
 executor.submit(() -> { System.out.printf("Factory thread affinity - '%s'%n",  Pinned.current().affinity()); });
 ```
 
-## Pinned Thread Executors
+## Pinned Executors
 
-#### ScheduledPinnedThreadPoolExecutor
+Using one of the `PinnedThreadFactory` implementations mentioned earlier, you can create affinity-aware `ExecutorService` implementations: 
 
-#### PinnedThreadPoolExecutor
+```java
+// affinity aware singled threaded executor 
+PinnedExecutors.newSinglePinnedThreadExecutor(factory);
 
-#### PinnedForkJoinPool
+// affinity aware pooled executor 
+PinnedExecutors.newFixedPinnedThreadPool(2,factory);
+
+// affinity aware singled threaded scheduled executor 
+PinnedExecutors.newSinglePinnedThreadScheduledExecutor(factory);
+
+// affinity aware pooled scheduled executor 
+PinnedExecutors.newScheduledPinnedThreadPool(2,factory);
+
+// affinity aware fork-join pooled executor
+PinnedExecutors.newPinnedWorkStealingPool(2,factory);
+```
