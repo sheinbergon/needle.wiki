@@ -1,6 +1,6 @@
 While the `PinnedThread` can act as a `Thread` drop-in replacement, modern threading use-cases usually deal with thread pools for computation resources allocation. The `needle-concurrent` module provides various affinity aware implementations for both `ThreadFactory` and `ExecutorService` in order to further make affinity control integration seamless.
 
-## Pinned Thread Factories
+## Pinned Thread Factory
 
 The `PinnedThreadFactory` interface set the lower-bound for `newThread` methods to `PinnedThread`, implying affinity-aware implementations
 for a both `ThreadFactory` and `ForkJoinPool.ForkJoinWorkerThreadFactory`.
