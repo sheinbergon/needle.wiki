@@ -9,3 +9,38 @@ In order to address this issue, the concept of CPU Shielding was conceived - exc
 
 
 ## JVM Thread Level Shielding
+
+Differing from other JVM core-affinity solutions, needle provides the option to control the affinity settings of JVM threads not managed directly by the programmer. Meaning, you can control the affinity of threads spawned by 3rd party libraries (or the JVM itself) with altering needing access to the source code.
+
+In order to use this feature, all you need to do is download and use needle's `javaagent` (available [here](https://search.maven.org/artifact/org.sheinbergon/needle-agent)).
+
+Note: The agent supports both dynamic and static loading.
+
+The agent accepts a single parameter - a file URL pointing to a yaml configuration file:
+
+```bash
+ java -javaagent:needle-agent-0.3.0-RELEASE.jar=file:/some/path/to/agent/configuration.yml -jar yourApplication.har
+```
+
+Note: The agent manifest relies on the versioned agent jar name (needle-agent-x.x.x-RELEASE.jar) for proper class-loading, do not change the jar file name. 
+
+### Agent configuration
+
+The yaml configuration file instructs the agent how to set affinity for various threads. It's structured in the following manner:
+
+```yaml
+defaultAffinity: 0
+affinityGroups:
+  - identifier: test-name-prefix
+    affinity: "0"
+    qualifier: NAME
+    matcher:
+      type: PREFIX
+      prefix: "needle-agent-thread"
+  - identifier: test-class-regex
+    affinity: 2
+    qualifier: CLASS
+    matcher:
+      type: REGEX
+      pattern: "org\\.sheinbergon\\..+NeedleAgentThread.*"
+```
