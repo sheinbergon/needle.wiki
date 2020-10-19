@@ -14,7 +14,7 @@ Differing from other JVM core-affinity solutions, needle provides the option to 
 
 In order to use this feature, all you need to do is download and use needle's `javaagent` (available [here](https://search.maven.org/artifact/org.sheinbergon/needle-agent)).
 
-Note: The agent supports both dynamic and static loading.
+_**Note:** The agent supports both dynamic and static loading._
 
 The agent accepts a single parameter - a file URL pointing to a yaml configuration file:
 
@@ -22,7 +22,7 @@ The agent accepts a single parameter - a file URL pointing to a yaml configurati
  java -javaagent:needle-agent-0.3.0-RELEASE.jar=file:/some/path/to/agent/configuration.yml -jar yourApplication.har
 ```
 
-Note: The agent manifest relies on the versioned agent jar name (needle-agent-x.x.x-RELEASE.jar) for proper class-loading, do not change the jar file name. 
+_**Note:** The agent manifest relies on the versioned agent jar name (needle-agent-x.x.x-RELEASE.jar) for proper class-loading, do not change the jar file name._
 
 ### Agent configuration
 
