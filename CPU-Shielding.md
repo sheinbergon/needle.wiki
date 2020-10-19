@@ -46,7 +46,8 @@ affinityGroups:
 ```
 
 ##### _defaultAffinity_
-Affinity setting to use for all JVM threads that does not match any of the affinity groups listed in this configuration file. `0` means no setting (use the process' affinity settings).
+Affinity setting to use for all JVM threads that does not match any of the affinity groups listed in this configuration file.  
+`0` means no setting (use the process' affinity settings).
 
 affinityGroups
 
