@@ -31,16 +31,34 @@ The yaml configuration file instructs the agent how to set affinity for various 
 ```yaml
 defaultAffinity: 0
 affinityGroups:
-  - identifier: test-name-prefix
+  - identifier: name-prefix-example
     affinity: "0"
     qualifier: NAME
     matcher:
       type: PREFIX
-      prefix: "needle-agent-thread"
-  - identifier: test-class-regex
+      prefix: "some-thread-name"
+  - identifier: class-regex-example
     affinity: 2
     qualifier: CLASS
     matcher:
       type: REGEX
-      pattern: "org\\.sheinbergon\\..+NeedleAgentThread.*"
+      pattern: "org\\.sheinbergon\\..+SomeThreadImplementation.*"
 ```
+
+defaultAffinity
+
+affinityGroups
+
+affinityGroups[*].identifier
+
+affinityGroups[*].affinity
+
+affinityGroups[*].qualifier
+
+affinityGroups[*].matcher
+
+affinityGroups[*].type
+
+affinityGroups[*].pattern
+
+affinityGroups[*].prefix
